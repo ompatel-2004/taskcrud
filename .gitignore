@@ -16,3 +16,11 @@ obj/
 *.sdf
 *.dbmdl
 *.log
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.sdf
+*.dbmdl
+*.log
