@@ -1,0 +1,18 @@
+# Visual Studio cache and temporary files
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.sdf
+*.dbmdl
+*.log
+# Visual Studio cache and temporary files
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.sdf
+*.dbmdl
+*.log
